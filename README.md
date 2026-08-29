@@ -4,10 +4,12 @@
 - 👯 I’m looking to collaborate on Data-driven projects, dashboards, or analytics case studies that turn raw data into meaningful stories
 - 🤔 I’m looking for help with Building predictive models and improving my data storytelling skills.
 - 💬 Ask me about Excel automation, Power BI dashboards, or starting in data analytics.
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/bijonkantiroy/)
-- 🌐 Portfolio: [bijon-portfolio.onrender.com](https://bijon-portfolio.onrender.com/)
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I can spend hours cleaning messy datasets.
+
+- How to reach me:
+- 📫 [LinkedIn](https://www.linkedin.com/in/bijonkantiroy/)
+- 🌐 Portfolio: [bijon-portfolio.onrender.com](https://bijon-portfolio.onrender.com/)
 
 
 ## 🌐 Socials:
